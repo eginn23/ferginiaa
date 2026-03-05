@@ -3,228 +3,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curriculum Vitae - Ferginia Sengka</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: #f2f2f2;
-    padding: 30px 20px;
-    min-height: 100vh;
-}
-
-.container {
-    max-width: 900px;
-    margin: 0 auto;
-    background: #ffffff;
-    border-radius: 6px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    overflow: hidden;
-}
-
-/* Header */
-.header {
-    background: #ffffff;
-    color: #000000;
-    padding: 40px;
-    border-bottom: 2px solid #ddd;
-}
-
-.header-content {
-    display: flex;
-    gap: 30px;
-    align-items: flex-start;
-}
-
-.photo {
-    width: 150px;
-    height: 150px;
-    border-radius: 6px;
-    border: 1px solid #ccc;
-    overflow: hidden;
-}
-
-.photo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.header-info h1 {
-    font-size: 2.2em;
-    margin-bottom: 5px;
-    font-weight: 700;
-}
-
-.status {
-    font-size: 1.1em;
-    margin-bottom: 15px;
-}
-
-.identity-details {
-    font-size: 0.95em;
-    line-height: 1.8;
-}
-
-/* Content */
-.content {
-    padding: 40px;
-}
-
-.section {
-    margin-bottom: 30px;
-}
-
-.section-title {
-    font-size: 1.3em;
-    font-weight: 700;
-    border-bottom: 2px solid #000;
-    padding-bottom: 8px;
-    margin-bottom: 15px;
-}
-
-/* Profil */
-.profile-text {
-    line-height: 1.8;
-    color: #333;
-}
-
-/* Pendidikan */
-.education-item {
-    margin-bottom: 15px;
-}
-
-.education-school {
-    font-weight: 700;
-}
-
-.education-major {
-    font-style: italic;
-}
-
-.education-year {
-    font-size: 0.9em;
-    color: #555;
-}
-
-/* Keahlian */
-.skills-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-    gap: 10px;
-}
-
-.skill-tag {
-    border: 1px solid #000;
-    padding: 8px;
-    text-align: center;
-    font-size: 0.95em;
-}
-
-/* Kontak */
-.contact-item {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 10px;
-}
-
-.contact-item a {
-    color: #000;
-    text-decoration: none;
-}
-
-.contact-item i {
-    width: 20px;
-}
-    </style>
+    <title>Portfolio - Ferginia Frili Sengka</title>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <div class="header-content">
-                <div class="photo-section">
-                    <div class="photo">
-                        <img src="foto.jpeg" alt="Foto Profil">
-                    </div>
-                </div>
 
-                <div class="header-info">
-                    <h1>Ferginia Frili Sengka</h1>
-                    <p class="status">Mahasiswa Teknik Informatika</p>
-                    <div class="identity-details">
-                        <p><strong>Tempat, Tanggal Lahir :</strong> Mundung, 23 Febuari 2006</p>
-                        <p><strong>Alamat :</strong>Kelurahan Wawali, Kecamatan Ratahan, Kab Mitra, Provinsi Sulawesi Utara</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <!-- Header -->
+    <header>
+        <h1>Ferginia Frili Sengka</h1>
+        <p>Web Developer | UI Designer | Mahasiswa</p>
 
-        <div class="content">
-            <section class="section">
-                <h2 class="section-title">
-                    <i class="fas fa-user"></i> Tentang Saya
-                </h2>
-                <p class="profile-text">
-                    Saya anak informatika yang punya minat di bidang pemrograman dan web. Saya senang mencoba hal-hal baru dan belajar dari setiap tugas yang saya kerjakan supaya kemampuan saya bisa terus berkembang.
-                </p>
-            </section>
+        <nav>
+    <ul>
+        <li><a href="#tentang">Tentang Saya</a></li>
+        <li><a href="#pendidikan">Pendidikan</a></li>
+        <li><a href="#pengalaman">Pengalaman</a></li>
+        <li><a href="#skill">Skill</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+</nav>
+    </header>
 
-            <section class="section">
-                <h2 class="section-title">
-                    <i class="fas fa-graduation-cap"></i> Pendidikan
-                </h2>
+    <hr>
 
-                <div class="education-item">
-                    <div class="education-school">Politeknik Negeri Manado</div>
-                    <div class="education-major">Teknik Informatika</div>
-                    <div class="education-year">2024 - Sekarang (Semester 4)</div>
-                </div>
+    <!-- Tentang Saya -->
+    <section id="tentang">
+        <h2>Tentang Saya</h2>
+        <p>
+             Saya anak informatika yang punya minat di bidang pemrograman dan web.
+        </p>
 
-                <div class="education-item">
-                    <div class="education-school">SMK Negeri 1 Ratahan</div>
-                    <div class="education-year">2021 - 2024</div>
-                </div>
-            </section>
+        <p>
+            Saya senang mencoba hal-hal baru dan belajar dari setiap tugas yang saya kerjakan supaya kemampuan saya bisa terus berkembang.
+        </p>
+    </section>
 
-            <section class="section">
-                <h2 class="section-title">
-                    <i class="fas fa-star"></i> Keahlian
-                </h2>
-                <div class="skills-container">
-                    <div class="skill-tag">HTML</div>
-                    <div class="skill-tag">MySQL</div>
-                    <div class="skill-tag">Microsoft Office</div>
-                    <div class="skill-tag">Figma</div>
-                    <div class="skill-tag">Canva</div>
-                </div>
-            </section> 
+    <hr>
 
-            <section class="section">
-                <h2 class="section-title">
-                    <i class="fas fa-phone"></i> Kontak
-                </h2>
-                <div class="contact-items">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <a href="mailto:ferginiasengka@gmail.com">ferginiasengka@gmail.com</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <a href="tel:+628123456789">+62 89695438188</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fab fa-github"></i>
-                        <a href="https://github.com/username" target="_blank">github.com/eginn23</a>
-                    </div>
-                </div>
-            </section>
-        </div>
-    </div>
+    <!-- Pendidikan -->
+    <section id="pendidikan">
+        <h2>Pendidikan</h2>
+        <p><strong>D4 Teknik Informatika</strong><br>
+        Politeknik Negeri Manado (2024 - Sekarang)</p>
+
+        <p><strong>SMK Negeri 1 Ratahan</strong><br>
+         (2021 - 2024)</p>
+    </section>
+
+    <hr>
+
+    <!-- Pengalaman -->
+   <section id="pengalaman">
+    <h2>Pengalaman / Project</h2>
+
+    <ul>
+        <li>
+            <strong>Dashboard Aplikasi Mobile</strong> – 
+            Mendesain UI dashboard modern dan minimalis di Figma.
+        </li>
+        <li>
+            <strong>Topologi Jaringan 3 Router</strong> – 
+            Membuat konfigurasi routing statis dan dinamis menggunakan Cisco Packet Tracer.
+        </li>
+         <li>
+            <strong>Simulasi Pemesanan Tiket Bioskop (Bahasa C)</strong> – 
+            Membuat program pemesanan tiket berbasis terminal dengan sistem input dan perhitungan otomatis menggunakan bahasa pemrograman C.
+        </li>
+         <li>
+            <strong>Website Portofolio</strong> – 
+            Membuat website portofolio pribadi menggunakan HTML5.
+        </li>
+    </ul>
+</section>
+
+    <hr>
+
+    <!-- Skill -->
+    <section id="skill">
+        <h2>Skill</h2>
+        <ul>
+            <li>HTML</li>
+            <li>Figma</li>
+            <li>Python</li>
+            <li>Canva</li>
+            <li>MySQL</li>
+            <li>Cisco Packet Tracer</li>
+            <li>Bahasa C</li>
+            <li>Microsoft Office</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>© 2026 Ferginia Frili Sengka</p>
+    </footer>
+
 </body>
 </html>
